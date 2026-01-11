@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="2">
+  ircle cx="50" cy="50" r="45"/>
+  <path d="M50 25v50M25 50h50"/>
+  ircle cx="50" cy="50" r="8" fill="white"/>
+</svg>
